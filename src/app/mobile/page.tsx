@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Metadata } from "next";
 import { pageMeta, SITE } from "@/lib/seo";
-import { GOOGLE_PLAY_URL } from "@/lib/app-links";
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/app-links";
 import { JsonLd } from "@/components/demos/json-ld";
 import { PageJsonLd } from "@/components/shared/page-jsonld";
 import { getPhoneScreens, type PhoneScreen } from "@/lib/phone-screens";
@@ -21,9 +21,9 @@ import { SectionHeading, WRAP } from "@/components/home/ui";
 export const revalidate = 300;
 
 export const metadata: Metadata = pageMeta({
-  title: "Vrodux ERP Mobile App for Android",
+  title: "Vrodux ERP Mobile App for iPhone and Android",
   description:
-    "Check sales, people, stock and customers, and act on approvals from your phone. The Vrodux ERP app for Android shows the modules your role can access, with the same login as the web app.",
+    "Check sales, people, stock and customers, and act on approvals from your phone. The Vrodux ERP app for iPhone and Android shows the modules your role can access, with the same login as the web app.",
   path: "/mobile",
   brand: false,
 });
@@ -31,7 +31,7 @@ export const metadata: Metadata = pageMeta({
 const faqs = [
   {
     q: "Is there an iPhone app?",
-    a: "Not yet. The app is on Android now, on Google Play. An App Store version is coming soon.",
+    a: "Yes. Vrodux ERP is on the App Store for iPhone and iPad, and on Google Play for Android phones.",
   },
   {
     q: "Does it work offline?",
@@ -68,9 +68,9 @@ const softwareLd = {
   description:
     "Companion mobile app for Vrodux ERP: approvals, CRM, attendance and leave, inventory scanning and more, based on the modules and permissions of your role.",
   applicationCategory: "BusinessApplication",
-  operatingSystem: "Android",
-  installUrl: GOOGLE_PLAY_URL,
-  downloadUrl: GOOGLE_PLAY_URL,
+  operatingSystem: "iOS, Android",
+  installUrl: [APP_STORE_URL, GOOGLE_PLAY_URL],
+  downloadUrl: [APP_STORE_URL, GOOGLE_PLAY_URL],
   publisher: { "@id": `${SITE}/#organization` },
 };
 

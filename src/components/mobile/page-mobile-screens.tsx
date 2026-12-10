@@ -14,7 +14,7 @@ export async function PageMobileScreens({ path, name }: { path: string; name: st
       <div className="container mx-auto max-w-5xl px-4">
         <h2 id="page-mobile-h" className="text-2xl font-semibold tracking-tight sm:text-3xl">{name} on your phone</h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">
-          The Vrodux ERP Android app has a screen for this too, showing what your role has access to. Screenshots show demo data.
+          The Vrodux ERP mobile app has a screen for this too, showing what your role has access to. Screenshots show demo data.
         </p>
         <ul className="mt-8 flex flex-wrap gap-6">
           {shots.map((s) => (

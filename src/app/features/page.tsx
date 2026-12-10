@@ -56,7 +56,7 @@ const platformCapabilities = [
   { icon: BarChart3, title: "Full Audit Trail", description: "Complete audit log of all system activities for compliance and security" },
   { icon: CheckCircle2, title: "VAT Compliance & Tax Reporting", description: "Prepare, check and export your UAE VAT 201 return from the ledger. You file on the FTA portal" },
   { icon: Globe, title: "API Access", description: "RESTful API for connecting Vrodux ERP with your other business systems" },
-  { icon: Smartphone, title: "Mobile App", description: "A companion app on Google Play for approvals, CRM, your own HR, barcode scanning and Vrodux AI, with push notifications. App Store coming soon" },
+  { icon: Smartphone, title: "Mobile App", description: "A companion app for iPhone and Android for approvals, CRM, your own HR, barcode scanning and Vrodux AI, with push notifications" },
   { icon: Bell, title: "Real-Time Notifications", description: "Alerts in the bell and as pop-ups the moment something needs you, stored so you see what you missed" },
   { icon: Bot, title: "Vrodux AI", description: "Ask questions or request changes across your modules. Every change needs your confirmation first" },
   { icon: LifeBuoy, title: "Help & Support", description: "Raise a ticket with the Vrodux team and watch the Video Guides, module walkthroughs inside the app" },

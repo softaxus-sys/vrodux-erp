@@ -7,7 +7,7 @@ import { PhoneShot } from "@/components/mobile/phone-shot";
 import type { PhoneScreen } from "@/lib/phone-screens";
 
 const CHIPS = [
-  { icon: Smartphone, text: "Android, on Google Play" },
+  { icon: Smartphone, text: "iPhone, iPad and Android" },
   { icon: KeyRound, text: "Same login as the web app" },
   { icon: ShieldCheck, text: "Two-factor supported" },
   { icon: Sparkles, text: "Included with every plan" },
@@ -42,7 +42,7 @@ export function MobileHero({ screens }: { screens: PhoneScreen[] }) {
         <div aria-hidden className="pointer-events-none absolute -right-20 -top-24 h-[30rem] w-[30rem] rounded-full bg-white/40 blur-3xl dark:bg-brand-400/20" />
         <div className={show ? "relative grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]" : "relative"}>
           <div>
-            <span className="inline-block border-b-[3px] border-brand-500 pb-1 text-sm font-semibold">Mobile app for Android</span>
+            <span className="inline-block border-b-[3px] border-brand-500 pb-1 text-sm font-semibold">Mobile app for iPhone and Android</span>
             <h1 className="mt-5 text-4xl font-medium leading-[1.06] tracking-[-0.03em] sm:text-5xl lg:text-6xl">Your whole business in your pocket.</h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-foreground/80 md:text-xl">
               Check sales, people, stock and customers, and act on approvals from anywhere.
@@ -50,7 +50,7 @@ export function MobileHero({ screens }: { screens: PhoneScreen[] }) {
             <div className="mt-8">
               <AppStoreButtons location="mobile_hero" />
             </div>
-            <p className="mt-4 text-sm text-foreground/70">Android now on Google Play. The App Store version is coming soon.</p>
+            <p className="mt-4 text-sm text-foreground/70">Available now on the App Store and Google Play.</p>
             <ul className="mt-8 flex flex-wrap gap-2.5">
               {CHIPS.map((c) => (
                 <li key={c.text} className="flex items-center gap-2 rounded-full border border-foreground/10 bg-white/60 px-3.5 py-1.5 text-xs font-medium backdrop-blur dark:bg-white/10">

@@ -1133,7 +1133,7 @@ Vrodux AI is reachable from the "Ask Vrodux" button, available from anywhere in 
     body: `
 The mobile app puts VroduxERP in your pocket — not a full copy of the web app, but a companion built for what actually makes sense away from a desk.
 
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.softaxis.vroduxerp). The App Store version is coming soon.
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.softaxis.vroduxerp) or [download it on the App Store](https://apps.apple.com/app/vrodux-erp/id6834345528).
 
 ## What the mobile app is for
 

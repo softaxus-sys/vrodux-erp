@@ -25,7 +25,7 @@ function AppleLogo({ className }: { className?: string }) {
 const base = "inline-flex h-12 min-w-[10.5rem] items-center gap-3 rounded-xl border px-4 text-left transition";
 
 /**
- * Google Play download button plus a disabled "Coming soon" App Store button.
+ * Google Play and App Store download buttons.
  * `onDark` is for dark backgrounds (hero, banners); the default suits light pages.
  */
 export function AppStoreButtons({
@@ -43,11 +43,6 @@ export function AppStoreButtons({
     onDark
       ? "border-white/40 bg-black text-white hover:border-white hover:bg-black/80"
       : "border-neutral-800 bg-black text-white hover:bg-neutral-800"
-  );
-  const soon = cn(
-    base,
-    "cursor-not-allowed",
-    onDark ? "border-white/25 bg-white/10 text-white/60" : "border-border bg-muted text-muted-foreground"
   );
 
   return (
@@ -67,30 +62,20 @@ export function AppStoreButtons({
         </span>
       </a>
 
-      {APP_STORE_URL ? (
-        <a
-          href={APP_STORE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={live}
-          aria-label="Download the Vrodux ERP app on the App Store"
-          onClick={() => trackEvent("app_download_click", { store: "app_store", location })}
-        >
-          <AppleLogo className="h-6 w-6 shrink-0" />
-          <span className="leading-tight">
-            <span className="block text-[10px] uppercase tracking-wide opacity-80">Download on the</span>
-            <span className="block text-base font-semibold">App Store</span>
-          </span>
-        </a>
-      ) : (
-        <span className={soon} role="img" aria-label="App Store, coming soon">
-          <AppleLogo className="h-6 w-6 shrink-0" />
-          <span className="leading-tight">
-            <span className="block text-[10px] uppercase tracking-wide">Coming soon on the</span>
-            <span className="block text-base font-semibold">App Store</span>
-          </span>
+      <a
+        href={APP_STORE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={live}
+        aria-label="Download the Vrodux ERP app on the App Store"
+        onClick={() => trackEvent("app_download_click", { store: "app_store", location })}
+      >
+        <AppleLogo className="h-6 w-6 shrink-0" />
+        <span className="leading-tight">
+          <span className="block text-[10px] uppercase tracking-wide opacity-80">Download on the</span>
+          <span className="block text-base font-semibold">App Store</span>
         </span>
-      )}
+      </a>
     </div>
   );
 }

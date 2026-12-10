@@ -18,7 +18,7 @@ Search the repo for `TODO(owner)` to find anything still open. Flags live in `sr
 ## Still open
 1. "500+ businesses", "40+ countries" and "4.9/5 from 200+ reviews" cannot be backed with evidence, so they stay removed.
 2. GDPR and UAE PDPL stay worded "designed to support" until legal confirms compliance.
-3. Mobile app: now on Google Play (`src/lib/app-links.ts`). The App Store button is a disabled "Coming soon" badge. When the iOS listing is live, set `APP_STORE_URL` in that file and the button becomes a link. The buttons are simple lookalikes, not the official store badge artwork. Swap in the official badges if you want them.
+3. Mobile app: on Google Play and the App Store (`src/lib/app-links.ts`). The buttons are simple lookalikes, not the official store badge artwork. Swap in the official badges if you want them.
 4. Hospitality: the housekeeping screen is fixed, but no housekeeping screenshot has been added. Send the image.
 5. E-invoicing page (`/e-invoicing`): verify the reported dates (ASP appointed by 31 March 2027, go-live 1 July 2027 for businesses under AED 50 million) with the Ministry of Finance before release.
 6. Solutions page: inter-company transactions and consolidated P&L are removed. Restore them only if the product supports them.

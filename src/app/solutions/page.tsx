@@ -82,7 +82,7 @@ const capabilities = [
   {
     icon: Smartphone,
     title: "Mobile App",
-    description: "A companion app on Google Play for approvals, CRM, your own HR, camera barcode scanning and Vrodux AI, with push notifications. The App Store version is coming soon.",
+    description: "A companion app for iPhone and Android for approvals, CRM, your own HR, camera barcode scanning and Vrodux AI, with push notifications.",
     features: ["Approvals inbox", "CRM", "Barcode scanning", "Push notifications", "Vrodux AI"],
   },
 ];

@@ -4,7 +4,7 @@ import { TRIAL_DAYS } from "@/lib/trial";
 
 const STEPS = [
   { icon: Rocket, title: "Start your free trial", text: `Sign up for the ${TRIAL_DAYS}-day free trial with unlimited users and no credit card.` },
-  { icon: Download, title: "Install from Google Play", text: "Search for Vrodux ERP on Google Play, or use the button at the top of this page." },
+  { icon: Download, title: "Install the app", text: "Search for Vrodux ERP on the App Store or Google Play, or use the buttons at the top of this page." },
   { icon: LogIn, title: "Sign in and get to work", text: "Use the same login as the web app and open the modules your role has." },
 ];
 
